@@ -6,7 +6,7 @@
 
 Complexity : Advanced
 
-A full-stack multi-tenant warehouse management web application built using Django MVT architecture and Django REST Framework (DRF), designed to help multiple independent organizations manage their warehouses, products, inventory operations, and stock movements through a centralized web application.
+A multi-tenant warehouse management web application with frontend and backend built using Django MVT architecture and Django REST Framework (DRF), designed to help multiple independent organizations manage their warehouses, products, inventory operations, and stock movements through a centralized web application.
 
 The frontend template is based on a full modern design by Claude AI, which has been extensively customized and extended with additional pages and backend integration.
 
