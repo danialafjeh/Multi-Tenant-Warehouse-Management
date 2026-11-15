@@ -34,7 +34,7 @@ Stockroom is primarily a server-rendered Django application, using Django Templa
 
 All database interactions are implemented using Django ORM, with a strong focus on query efficiency, performance, and maintainability.
 
-The project uses Django ORM optimization techniques such as `select_related()` to retrieve related objects efficiently, reduce unnecessary database queries and to minimize unnecessary database queries and prevent N+1 query problems.
+The project uses Django ORM optimization techniques such as `select_related()` to retrieve related objects efficiently, reduce unnecessary database queries and prevent N+1 query problems.
 Queries are carefully structured to avoid redundant database access, minimize unnecessary data retrieval, and improve performance across different application modules.
 Database operations are designed to maintain readable, maintainable, and efficient code while taking advantage of Django ORM capabilities. These optimizations help reduce query overhead, particularly when working with related models and organization-scoped data in the multi-tenant architecture.
 
